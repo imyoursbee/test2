@@ -1,0 +1,60 @@
+{
+  "Breads": [
+    [
+      "/breads/anadama-bread/",
+      "Anadama"
+    ],
+    [
+      "/breads/anpan/",
+      "Anpan"
+    ],
+    [
+      "/breads/appam-hoppers/",
+      "Appam"
+    ],
+    [
+      "/breads/arepa/",
+      "Arepa"
+    ]
+  ],
+  "Locations": [
+    [
+      "/locations/new-york/",
+      "Hof"
+    ],
+    [
+      "/locations/reykjavik/",
+      "Reykjavik"
+    ],
+    [
+      "/locations/london/",
+      "Vik"
+    ]
+  ],
+  "Blog": [
+    [
+      "/blog/wild-yeast/",
+      "Tracking Wild Yeast"
+    ],
+    [
+      "/blog/bread-circuses/",
+      "Bread and Circuses"
+    ],
+    [
+      "/blog/icelandic-baking/",
+      "The Great Icelandic Baking Show"
+    ],
+    [
+      "/blog/joy-baking-soda/",
+      "The Joy of (Baking) Soda"
+    ],
+    [
+      "/blog/sliced-bread/",
+      "The Greatest Thing Since Sliced Bread"
+    ],
+    [
+      "/blog/desserts-benefits/",
+      "Desserts with Benefits"
+    ]
+  ]
+}

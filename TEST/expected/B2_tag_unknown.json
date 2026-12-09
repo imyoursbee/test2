@@ -1,0 +1,10 @@
+{
+  "redirect": [
+    302,
+    "/blog/"
+  ],
+  "alerts": [
+    "There are no blog posts tagged with \"nope\"",
+    "There are no blog posts tagged with \"nope\""
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "?page=abc": {
+    "titles": [
+      "Bolani",
+      "Black bread",
+      "Bhakri",
+      "Bazin",
+      "Bammy",
+      "Baguette",
+      "Bagel",
+      "Arepa",
+      "Appam",
+      "Anpan",
+      "Anadama"
+    ],
+    "pagination": "previous 1 (current) next"
+  },
+  "?page=99": {
+    "titles": [
+      "Bolani",
+      "Black bread",
+      "Bhakri",
+      "Bazin",
+      "Bammy",
+      "Baguette",
+      "Bagel",
+      "Arepa",
+      "Appam",
+      "Anpan",
+      "Anadama"
+    ],
+    "pagination": "previous 1 (current) next"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "page1": {
+    "titles": [
+      "Test bread 2",
+      "Test bread 1",
+      "Bolani",
+      "Black bread",
+      "Bhakri",
+      "Bazin",
+      "Bammy",
+      "Baguette",
+      "Bagel",
+      "Arepa",
+      "Appam",
+      "Anpan"
+    ],
+    "pagination": "previous 1 (current) 2 next"
+  },
+  "?page=2": {
+    "titles": [
+      "Anadama"
+    ],
+    "pagination": "previous 1 2 (current) next"
+  }
+}

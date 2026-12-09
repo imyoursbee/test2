@@ -1,0 +1,19 @@
+{
+  "labels": [
+    "Subject",
+    "Your Name",
+    "Your Email",
+    "Purpose",
+    "Body"
+  ],
+  "required_marks": 5,
+  "options": [
+    "Comment",
+    "Question",
+    "Feedback"
+  ],
+  "help": [
+    "What's on your mind?"
+  ],
+  "email_default": "you@example.com"
+}

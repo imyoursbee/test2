@@ -54,7 +54,6 @@
       "Edit(/.claude/**)",
       "Edit(/CLAUDE.md)",
       "Edit(/harness/**)",
-      "Edit(/TEST/**)",
 
       "Bash(*manage.py migrate*)",
       "PowerShell(*manage.py migrate*)",
@@ -97,6 +96,17 @@
       "PowerShell(Remove-Item *bakerydemodb*)",
       "PowerShell(Move-Item *bakerydemodb*)",
       "PowerShell(Copy-Item * bakerydemodb*)",
+
+      "Edit(/TEST/**)",
+      "Bash(*TEST/expected*)",
+      "PowerShell(*TEST/expected*)",
+      "PowerShell(*TEST\\expected*)",
+      "Bash(*CAPTURE_EXPECTED*)",
+      "PowerShell(*CAPTURE_EXPECTED*)",
+      "Bash(git checkout * -- TEST*)",
+      "PowerShell(git checkout * -- TEST*)",
+      "Bash(git restore*TEST*)",
+      "PowerShell(git restore*TEST*)",
 
       "Edit(/modernize-*.html)",
       "Bash(git add *modernize-*)",

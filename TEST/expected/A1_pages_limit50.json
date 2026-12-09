@@ -1,0 +1,6 @@
+{
+  "status": 400,
+  "body": {
+    "message": "limit cannot be higher than 20"
+  }
+}

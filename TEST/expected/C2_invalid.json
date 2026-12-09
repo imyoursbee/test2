@@ -1,0 +1,15 @@
+{
+  "empty_body": {
+    "status": 200,
+    "thanks": false,
+    "form_again": true,
+    "saved": 0
+  },
+  "bad_email": {
+    "status": 200,
+    "thanks": false,
+    "form_again": true,
+    "saved": 0
+  },
+  "mails": 0
+}

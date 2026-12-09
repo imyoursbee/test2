@@ -1,0 +1,7 @@
+{
+  "form_action": "/search",
+  "redirect": [
+    301,
+    "/search/?q=bread"
+  ]
+}

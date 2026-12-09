@@ -1,0 +1,40 @@
+{
+  "tags": [
+    [
+      "baking",
+      "/blog/tags/baking"
+    ],
+    [
+      "dessert",
+      "/blog/tags/dessert"
+    ],
+    [
+      "fermentation",
+      "/blog/tags/fermentation"
+    ],
+    [
+      "fire",
+      "/blog/tags/fire"
+    ],
+    [
+      "grain",
+      "/blog/tags/grain"
+    ],
+    [
+      "sandwich",
+      "/blog/tags/sandwich"
+    ],
+    [
+      "soda",
+      "/blog/tags/soda"
+    ],
+    [
+      "yeast",
+      "/blog/tags/yeast"
+    ]
+  ],
+  "first_tag_link": [
+    301,
+    "/blog/tags/baking/"
+  ]
+}
