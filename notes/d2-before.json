@@ -1,0 +1,17 @@
+{
+  "_measured": "2026-12-09, 올리기 직전 실제 DB(bakerydemodb)의 백업 data/bakerydemodb.before 에서 행 수를 셌다 (TEST/ 잠금 뒤라 TEST/expected 대신 여기에 둔다)",
+  "wagtailcore_page": 31,
+  "blog_blogpage": 6,
+  "breads_breadpage": 11,
+  "locations_locationpage": 6,
+  "wagtailimages_image": 37,
+  "wagtailimages_rendition": 15,
+  "wagtailcore_collection": 4,
+  "taggit_tag": 13,
+  "wagtailforms_formsubmission": 1,
+  "wagtailsearch_query": 3,
+  "wagtailsearch_querydailyhits": 3,
+  "base_people": 4,
+  "breads_breadingredient": 5,
+  "base_footertext": 1
+}
